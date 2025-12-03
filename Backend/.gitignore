@@ -1,0 +1,81 @@
+# ---------------------------
+# Node.js dependencies
+# ---------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+
+# ---------------------------
+# Environment variables
+# ---------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ---------------------------
+# Logs
+# ---------------------------
+logs/
+*.log
+log.txt
+debug.log
+error.log
+
+# PM2 logs
+.pids
+*.pid
+*.seed
+*.pid.lock
+
+# ---------------------------
+# Runtime data
+# ---------------------------
+tmp/
+temp/
+.cache/
+
+# ---------------------------
+# OS / Editor files
+# ---------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ---------------------------
+# Build & output folders
+# ---------------------------
+dist/
+build/
+coverage/
+
+# ---------------------------
+# MongoDB data (if using local database)
+# ---------------------------
+/data/db/
+*.ns
+*.wt
+
+# ---------------------------
+# Babel / TypeScript (if used)
+# ---------------------------
+.cache/
+*.tsbuildinfo
+
+# ---------------------------
+# Uploads
+# ---------------------------
+uploads/
+public/uploads/
+
+# ---------------------------
+# Misc
+# ---------------------------
+*.bak
+*.tmp
