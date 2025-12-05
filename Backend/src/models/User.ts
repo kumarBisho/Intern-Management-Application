@@ -62,5 +62,5 @@ UserSchema.methods.comparePassword = function( password: string): Promise<boolea
 
 UserSchema.index({email:1});
 
-export const User: Model<IUser> = mongoose.models.User || mongoose.model<IUser>('User', UserSchema)
+export const User: Model<IUser> = mongoose.models.User || mongoose.model<IUser>('User', UserSchema);
 
